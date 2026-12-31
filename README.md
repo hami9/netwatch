@@ -1,1 +1,1 @@
-# Codebase
+Netwatch is a Linux x86-64 terminal program that checks whether TCP services are reachable. Build it with make, then run ./netwatch HOST PORT, or use ./netwatch -i SECONDS -t MILLISECONDS -c COUNT HOST PORT to set the check interval, timeout, and number of checks. It reports successful connections with their latency and failures with a reason.
